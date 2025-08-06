@@ -14,7 +14,7 @@ app.post("/search", async (req, res) => {
       location_region,
       job_company_name,
       job_company_industry,
-      size = 10, // default to 10 if not provided
+      size = 5, // default to 10 if not provided
     } = req.body;
 
     const PDL_API_KEY = req.headers["x-api-key"];
